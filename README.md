@@ -1,5 +1,9 @@
 # Enerchain
 
+<p align="center">
+  <img src="docs/images/enerchain-banner.jpg" alt="Enerchain icon: a lightning bolt over a hexagonal seal, with circuit traces" width="720">
+</p>
+
 **Power is the new gold.**
 
 Release: **v0.0.1** (documentation edition doc-1.4, 2026-10-10). See [CHANGELOG.md](CHANGELOG.md).
